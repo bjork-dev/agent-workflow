@@ -43,6 +43,8 @@ Use the GitHub Blog and Awesome Copilot workflows as sources. Select recent,
 relevant GitHub updates that help developers learn GitHub.
 Update only `site/content/github-info.md`, following Mona's notes, preserving
 useful existing content, and linking to the official source for each update.
+If staging changes, stage only `site/content/github-info.md`; do not use
+`git add -A` or stage unrelated files.
 Check open pull requests for overlapping proposed updates before creating one.
 
 If there are meaningful, sourced changes not already proposed, use
